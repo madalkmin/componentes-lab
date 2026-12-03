@@ -7,6 +7,10 @@ export const CATEGORIES = [
   { id: 'datas', label: 'Datas', hint: 'calendários, date pickers' },
   { id: 'navegacao', label: 'Navegação' },
   { id: 'dados', label: 'Exibição de dados' },
+  { id: 'botoes', label: 'Botões e ações' },
+  { id: 'midia', label: 'Mídia e layout', hint: 'carrossel, accordion, player' },
+  { id: 'efeitos', label: 'Texto e efeitos' },
+  { id: 'formularios', label: 'Formulários', hint: 'login, checkout, filtros' },
 ];
 
 export const STYLES = [
