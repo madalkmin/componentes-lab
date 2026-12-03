@@ -137,3 +137,9 @@
 @keyframes fm-in{from{opacity:0;transform:translateY(6px)}}
 .fm-none{grid-column:1/-1;text-align:center;padding:36px 10px;color:var(--c-muted);font-size:14px}
 @media (prefers-reduced-motion: reduce){.fm-demo *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.fm-demo [hidden]{display:none!important}
+.fm-f,.fm-sec,.fm-2>*,.fm-3>*,.fm-co>*{min-width:0}
+.fm-in input{width:100%}
+.fm-co .fm-card{padding:22px}
+.fm-cc{max-width:340px;width:100%;justify-self:center}
+.fm-sum .it b,.fm-sum .it small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fm-sum .it span{white-space:nowrap;font-weight:600}
