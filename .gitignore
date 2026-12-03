@@ -1,0 +1,4 @@
+node_modules
+dist
+.impeccable
+.claude/settings.local.json

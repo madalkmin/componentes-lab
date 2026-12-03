@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Componentes Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#/">◆ Componentes Lab</a>
+      <label class="side-search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="sideSearch" type="search" placeholder="Buscar componentes…" autocomplete="off" aria-label="Buscar componentes" /><kbd>Ctrl K</kbd></label>
+      <nav id="nav"></nav>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="ps" id="pageSearchBox">
+          <svg class="ps-ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="pageSearch" type="text" placeholder="Buscar nesta página…" autocomplete="off" spellcheck="false" aria-label="Buscar componentes nesta página" />
+          <span class="ps-count" id="pageCount"></span>
+          <button class="ps-clear" id="pageClear" type="button" aria-label="Limpar busca"><svg viewBox="0 0 20 20"><path d="M6 6l8 8M14 6l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+          <kbd>/</kbd>
+        </div>
+        <button class="btn-ghost" id="themeToggle">Personalizar</button>
+      </header>
+      <section id="view"></section>
+    </main>
+    <aside class="customizer" id="customizer" hidden></aside>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
